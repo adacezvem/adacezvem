@@ -216,7 +216,7 @@
         { "id": "lotus-karamel-cheesecake", "name": "Lotus Karamel Cheesecake", "price": 250, "image": "lotus-karamel-cheesecake.jpg" },
         { "id": "fistik-royal", "name": "Fıstık Royal", "price": 330, "image": "fistik-royal.jpg" },
         { "id": "lotus-cheesecake", "name": "Lotus Cheesecake", "price": 300, "image": "lotus-cheesecake.jpg" },
-        { "id": "snickers-lezzeti", "name": "Snickers Lezzeti", "price": 300, "image": "snickers-lezzeti.jpg" },
+        { "id": "snickers", "name": "Snickers", "price": 300, "image": "snickers.jpg" },
         { "id": "san-sebastian", "name": "San Sebastian Cheesecake", "price": 300, "image": "san-sebastian.jpg" },
         { "id": "bogurtlen-cikolatali-pasta", "name": "Böğürtlen Çikolatalı Pasta", "price": 300, "image": "bogurtlen-cikolatali-pasta.jpg" },
         { "id": "brownie", "name": "Brownie", "price": 300, "image": "brownie.jpg" },
