@@ -222,7 +222,7 @@
         { "id": "brownie", "name": "Brownie", "price": 300, "image": "brownie.jpg" },
         { "id": "cilekli-bella-vista", "name": "Çilekli Bella Vista", "price": 300, "image": "cilekli-bella-vista.jpg" },
         { "id": "pavlova", "name": "Pavlova", "price": 330, "image": "pavlova.jpg" },
-        { "id": "tiramisu", "name": "Tiramisu", "price": 300, "image": "tiramisu.jpeg" },
+        { "id": "tiramisu", "name": "Tiramisu", "price": 300, "image": "tiramisu.jpg" },
         { "id": "brownie", "name": "Brownie", "price": 300, "image": "brownie.jpg" }
       ]
     },
