@@ -207,21 +207,21 @@
         { "id": "waffle-kahve", "name": "Waffle Latte", "price": 320, "image": "waffle-latte.jpg", "desc": "Americano ve Türk Kahvesinde de geçerlidir!" }
       ]
     },
-    {
+        {
       "id": "tatlilar",
       "label": "Tatlılar",
       "image": "kategori-tatlilar.jpg",
       "items": [
-        { "id": "visneli-brownie", "name": "Vişneli Brownie", "price": 285, "image": "visneli-brownie.jpg" },
-        { "id": "magnolia-cilekli", "name": "Çilekli Magnolia", "price": 175, "image": "magnolia-cilekli.jpg" },
-        { "id": "brownie", "name": "Brownie", "price": 265, "image": "brownie.jpg" },
-        { "id": "mozaik-pasta", "name": "Mozaik Pasta", "price": 200, "image": "mozaik-pasta.jpg" },
-        { "id": "snickers-lezzeti", "name": "Snickers Lezzeti", "price": 285, "image": "snickers-lezzeti.jpg" },
-        { "id": "redvelvet", "name": "Redvelvet", "price": 275, "image": "redvelvet.jpg" },
-        { "id": "san-sebastian", "name": "San Sebastian Cheesecake", "price": 290, "image": "san-sebastian.jpg" },
-        { "id": "lotus-cheesecake", "name": "Lotus Cheesecake", "price": 280, "image": "lotus-cheesecake.jpg" },
-        { "id": "lime", "name": "Lime", "price": 280, "image": "lime.jpg" },
-        { "id": "meyveli-rulo-pasta", "name": "Meyveli Rulo Pasta", "price": 280, "image": "meyveli-rulo-pasta.jpg" }
+        { "id": "fistik-bahcesi", "name": "Fıstık Bahçesi", "price": 250, "image": "fistik-bahcesi.jpg" },
+        { "id": "lotus-karamel-cheesecake", "name": "Lotus Karamel Cheesecake", "price": 250, "image": "lotus-karamel-cheesecake.jpg" },
+        { "id": "fistik-royal", "name": "Fıstık Royal", "price": 330, "image": "fistik-royal.jpg" },
+        { "id": "lotus-cheesecake", "name": "Lotus Cheesecake", "price": 300, "image": "lotus-cheesecake.jpg" },
+        { "id": "snickers-lezzeti", "name": "Snickers Lezzeti", "price": 300, "image": "snickers-lezzeti.jpg" },
+        { "id": "san-sebastian", "name": "San Sebastian Cheesecake", "price": 300, "image": "san-sebastian.jpg" },
+        { "id": "bogurtlen-cikolatali-pasta", "name": "Böğürtlen Çikolatalı Pasta", "price": 300, "image": "bogurtlen-cikolatali-pasta.jpg" },
+        { "id": "brownie", "name": "Brownie", "price": 300, "image": "brownie.jpg" },
+        { "id": "cilekli-bella-vista", "name": "Çilekli Bella Vista", "price": 300, "image": "cilekli-bella-vista.jpg" },
+        { "id": "pavlova", "name": "Pavlova", "price": 330, "image": "pavlova.jpg" }
       ]
     },
     {
